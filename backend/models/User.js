@@ -23,6 +23,7 @@ const userSchema = mongoose.Schema({
   profilePicture: { type: String, required: true },
   password: { type: String, required: true },
   ratings: { type: [ratingSchema], default: [] },
+  isApproved: { type: Boolean, default: false },
 });
 
 const User = mongoose.model("User", userSchema);
