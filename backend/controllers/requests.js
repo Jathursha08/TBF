@@ -46,6 +46,9 @@ export const getRequests = async (req, res) => {
           tripOwnerName: tripOwner?.name || "",
           tripOwnerProfilePicture: tripOwner?.profilePicture || "",
           tripOwnerId: trip ? String(trip.ownerId) : "",
+          tripTravelDate: trip?.travelDate || "",
+          tripFrom: trip?.from || "",
+          tripTo: trip?.to || "",
         };
       }),
     );

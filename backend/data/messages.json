@@ -1,0 +1,18 @@
+[
+  {
+    "requestId": "REQUEST_ID_1",
+    "text": "Hi! Ready for the trip to Colombo?"
+  },
+  {
+    "requestId": "REQUEST_ID_1",
+    "text": "Yes! Planning to leave at 7:00 AM."
+  },
+  {
+    "requestId": "REQUEST_ID_2",
+    "text": "What time are we meeting at Jaffna?"
+  },
+  {
+    "requestId": "REQUEST_ID_2",
+    "text": "Meet at 6:30 AM at the bus stand."
+  }
+]

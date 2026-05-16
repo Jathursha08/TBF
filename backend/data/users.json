@@ -1,0 +1,50 @@
+[
+  {
+    "username": "Alice",
+    "name": "Alice",
+    "studentId": "2022ICT001",
+    "email": "alice@gmail.com",
+    "phone": "0771234567",
+    "university": "University Of Vavuniya",
+    "faculty": "Applied Science",
+    "department": "Physical Science",
+    "profilePicture": "https://i.pravatar.cc/150?img=47",
+    "password": "123456"
+  },
+  {
+    "username": "Bob",
+    "name": "Bob",
+    "studentId": "2022AMC010",
+    "email": "bob@gmail.com",
+    "phone": "0762345678",
+    "university": "University Of Vavuniya",
+    "faculty": "Applied Science",
+    "department": "Physical Science",
+    "profilePicture": "https://i.pravatar.cc/150?img=12",
+    "password": "123456"
+  },
+  {
+    "username": "Ramkumar",
+    "name": "Ramkumar",
+    "studentId": "2022CS045",
+    "email": "ram@gmail.com",
+    "phone": "0753456789",
+    "university": "University Of Vavuniya",
+    "faculty": "Applied Science",
+    "department": "Computer Science",
+    "profilePicture": "https://i.pravatar.cc/150?img=33",
+    "password": "123456"
+  },
+  {
+    "username": "Neha",
+    "name": "Neha",
+    "studentId": "2023IT024",
+    "email": "neha@gmail.com",
+    "phone": "0744567890",
+    "university": "University Of Vavuniya",
+    "faculty": "Applied Science",
+    "department": "Physical Science",
+    "profilePicture": "https://i.pravatar.cc/150?img=1",
+    "password": "123456"
+  }
+]

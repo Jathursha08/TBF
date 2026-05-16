@@ -11,6 +11,7 @@ import messageRoutes from "./routes/messages.js";
 
 import dotenv from "dotenv";
 dotenv.config();
+console.log("JWT_SECRET loaded:", process.env.JWT_SECRET);
 
 const app = express();
 const PORT = process.env.PORT || 3000;

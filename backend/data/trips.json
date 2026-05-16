@@ -1,0 +1,34 @@
+[
+  {
+    "from": "Vavuniya",
+    "to": "Colombo",
+    "travelDate": "2026-06-01",
+    "vehicleType": "Bus",
+    "seatsAvailable": 3,
+    "costPerPerson": 500
+  },
+  {
+    "from": "Jaffna",
+    "to": "Vavuniya",
+    "travelDate": "2026-06-03",
+    "vehicleType": "Van",
+    "seatsAvailable": 4,
+    "costPerPerson": 300
+  },
+  {
+    "from": "Vavuniya",
+    "to": "Kilinochchi",
+    "travelDate": "2026-06-05",
+    "vehicleType": "Bus",
+    "seatsAvailable": 2,
+    "costPerPerson": 200
+  },
+  {
+    "from": "Vavuniya",
+    "to": "Anuradhapura",
+    "travelDate": "2026-06-07",
+    "vehicleType": "Car",
+    "seatsAvailable": 2,
+    "costPerPerson": 400
+  }
+]

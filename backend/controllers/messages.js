@@ -60,6 +60,54 @@ export const sendMessage = async (req, res) => {
   }
 };
 
+// GET /messages/unread-senders — returns list of senders with unread messages (with profile pics)
+export const getUnreadSenders = async (req, res) => {
+  try {
+    const userId = req.user.id.toString();
+
+    // Find all accepted requests where I'm involved
+    const myTrips = await Trip.find({ ownerId: userId });
+    const myTripIds = myTrips.map((t) => t._id.toString());
+
+    const acceptedRequests = await Request.find({
+      status: "Accepted",
+      $or: [{ requesterId: userId }, { tripId: { $in: myTripIds } }],
+    });
+
+    const requestIds = acceptedRequests.map((r) => r._id.toString());
+
+    // Get unread messages not sent by me
+    const unreadMessages = await Message.find({
+      requestId: { $in: requestIds },
+      senderId: { $ne: userId },
+      readBy: { $ne: userId },
+    }).sort({ createdAt: -1 });
+
+    // Group by sender, get unique senders with latest message info
+    const senderMap = new Map();
+    for (const msg of unreadMessages) {
+      if (!senderMap.has(msg.senderId)) {
+        const sender = await User.findById(msg.senderId);
+        senderMap.set(msg.senderId, {
+          senderId: msg.senderId,
+          senderName: msg.senderName || sender?.name || "Buddy",
+          senderProfilePicture: sender?.profilePicture || "",
+          requestId: msg.requestId,
+          latestMessage: msg.text,
+          latestAt: msg.createdAt,
+          unreadCount: 1,
+        });
+      } else {
+        senderMap.get(msg.senderId).unreadCount += 1;
+      }
+    }
+
+    res.json({ senders: Array.from(senderMap.values()) });
+  } catch (err) {
+    res.status(500).send(err.message);
+  }
+};
+
 // GET /messages/unread-count — returns count of unread messages across all accepted requests
 export const getUnreadCount = async (req, res) => {
   try {
